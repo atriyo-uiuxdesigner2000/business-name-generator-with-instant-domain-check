@@ -1,0 +1,8 @@
+{
+  "name": "NameMint",
+  "description": "Generate brandable business names and check .com, .ai, .io, .co, .in, and .uk domain availability privately in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
